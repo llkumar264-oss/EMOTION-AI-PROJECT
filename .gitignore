@@ -1,0 +1,11 @@
+# Python / Backend
+_pycache_/
+*.pyc
+.env
+temp_*
+
+# Node / Frontend
+frontend/node_modules/
+frontend/build/
+frontend/.DS_Store
+frontend/npm-debug.log*
